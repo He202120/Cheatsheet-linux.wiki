@@ -1,2 +1,7 @@
+## **La commande scp**
 Permet de transfer un fichier d'un pc à un autre (je l'ai utilisé pour transferer des fichiers vers un vps)  
 `scp <nom du fichier> <remote_username>@<ip de la machine>:/remote/directory`
+
+## **La commande zip**
+Permet de rendre un fichier moins volumineux  
+`zip <nom du fichier zip> <le nomd du ou des fichiers a zip>`

@@ -52,6 +52,22 @@ Permet de créer un répertoire
 Pour créer des sous-répertoires    
 `mkdir -p <nom du répertoire>/<nom du sous-répertoire>`
 
+## **La commande mv**
+Permet de déplacer des fichiers ou répertoires    
+`mv <chemin ou nom du répertoire> <chemin de la destination>`
+
+Permet aussi de renomer un fichier  
+`mv <nom du fichier> <nouveau nom>`
+
+## **La commande rm**
+Permet de supprimer un fichier  
+`rm <nom du fichier>`
+
+Permet aussi de supprimer un répertoire et tout son contenu  
+`rm -rf <nom du répertoire>`
+
+
+
 
 
 

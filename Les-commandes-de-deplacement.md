@@ -14,4 +14,13 @@ Permet d'aller au répertoire racine
 Permet d'aller vers un répertoire grace à son chemin  
 `cd <chemin du répertoire>`
 
+## **La commande ls**
+Permet d'afficher le contenu du répertoire courant  
+`ls`
+Permet d'afficher le contenu caché  
+`ls -a`
+Permet d'afficher différentes informations sur le contenu (exemple: la date de création,les permissions)  
+`ls -l`
+
+
 

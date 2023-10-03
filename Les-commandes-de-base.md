@@ -90,6 +90,8 @@ Permet de prendre les phrase dans un fichier qui contient un mot
 Permet d'ouvrir un éditeur de texte pour un fichier  
 `nano <nom du fichier>`
 
-
+## **La commande tail**
+Permet d'afficher les x dernières lignes d'un fichier  
+`tail -n 3 <nom du fichier>`
 
 

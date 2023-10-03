@@ -86,6 +86,9 @@ Permet de gérer les permissions sur les répertoires et fichiers
 Permet de prendre les phrase dans un fichier qui contient un mot   
 `grep <mot a filter> <nom d'un fichier>`
 
+## **La commande nano**
+Permet d'ouvrir un éditeur de texte pour un fichier  
+`nano <nom du fichier>`
 
 
 

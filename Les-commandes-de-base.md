@@ -26,10 +26,10 @@ Permet d'afficher différentes informations sur le contenu (exemple: la date de 
 
 ## **La commande pwd**
 Permet d'afficher le chemin absolu du répertoire dans lequel on se trouve  
-'pwd'
+`'pwd'`
 
 ## **La commande cat**
 Permet d'afficher le contenu d'un fichier directement dans la console (sans l'éditer)  
-'cat <nom du fichier>'
+`'cat <nom du fichier>'`
 
 

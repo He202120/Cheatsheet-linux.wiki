@@ -1,2 +1,3 @@
-Utilisé si on veut revenir dans le fichier précédent:  
+Permet d'aller du répertoire courant vers le répertoire parent:  
   `cd ..`      
+

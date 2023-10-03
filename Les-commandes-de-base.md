@@ -49,3 +49,9 @@ Permet de copier un répertoire
 Permet de créer un répertoire    
 `mkdir <nom du répertoire>`
 
+Pour créer des sous-répertoires    
+`mkdir -p <nom du répertoire>/<nom du sous-répertoire>`
+
+
+
+

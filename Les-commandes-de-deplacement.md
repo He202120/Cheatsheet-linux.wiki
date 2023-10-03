@@ -4,4 +4,7 @@ Permet d'aller du répertoire courant vers le répertoire parent:
 Permet d'aller au répertoire précédent:  
   `cd -`
 
+Permet de revenir au répertoire home  
+  `cd ~`
+
 

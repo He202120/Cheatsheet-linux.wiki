@@ -74,6 +74,13 @@ Permet de supprimer un répertoire
 Permet afficher des informations sur une commande  
 `man <nom de la commande>`
 
+## **La commande touch**
+Permet de créer un fichier  
+`touch <nom du fichier>`
+
+## **La commande chmod**
+Permet de gérer les permissions sur les répertoires et fichiers  
+`chmod <u(utilisateur)g(groupe)o(autre)=<r(lecture)w(write)x(exécution)> <nom du fichier ou répertoire>`
 
 
 

@@ -24,5 +24,12 @@ Permet d'afficher le contenu caché
 Permet d'afficher différentes informations sur le contenu (exemple: la date de création,les permissions)  
 `ls -l`
 
+## **La commande pwd**
+Permet d'afficher le chemin absolu du répertoire dans lequel on se trouve  
+'pwd'
+
+## **La commande cat**
+Permet d'afficher le contenu d'un fichier directement dans la console (sans l'éditer)  
+'cat <nom du fichier>'
 
 

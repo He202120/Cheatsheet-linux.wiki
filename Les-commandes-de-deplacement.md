@@ -1,2 +1,2 @@
-Utilisé si on veut revenir dans le fichier précédent.  
+Utilisé si on veut revenir dans le fichier précédent:  
   `cd ..`      

@@ -37,6 +37,9 @@ Permet de copier un fichier du répertoire courant à un autre
 `cp <nom d'un fichier> <chemin de la destination>`
 
 Permet de copier un fichier d'un répertoire à un autre  
-`cp <chemin du répertoire/nom du fichier> <chemin de la destionation>`
+`cp <chemin du répertoire/nom du fichier> <chemin de la destination>`
+
+Si l'on désire modifier le nom du fichier  
+`cp <chemin du répertoire/nom du fichier> <chemin de la destination/nouveau nom du fichier>`
 
 

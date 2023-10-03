@@ -1,14 +1,14 @@
 ## **La commande cd**
 Permet d'aller du répertoire courant vers le répertoire parent       
-  `cd ..`   
+`cd ..`   
 
 Permet d'aller au répertoire précédent   
-  `cd -`
+`cd -`
 
 Permet de revenir au répertoire home  
-  `cd ~` ou `cd`
+`cd ~` ou `cd`
 
 Permet de d'aller au répertoire racine  
-  `cd /`
+`cd /`
 
 

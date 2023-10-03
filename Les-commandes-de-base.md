@@ -42,4 +42,7 @@ Permet de copier un fichier d'un répertoire à un autre
 Si l'on désire modifier le nom du fichier  
 `cp <chemin du répertoire/nom du fichier> <chemin de la destination/nouveau nom du fichier>`
 
+Permet de copier un répertoire  
+`cp -r <chemin du répertoire> <destination>`
+
 

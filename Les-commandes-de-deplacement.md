@@ -1,4 +1,4 @@
-## **La commande cd** '#ffffff'
+## **La commande cd** '#000000'
 Permet d'aller du répertoire courant vers le répertoire parent       
   `cd ..`   
 

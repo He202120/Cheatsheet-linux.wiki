@@ -33,7 +33,10 @@ Permet d'afficher le contenu d'un fichier directement dans la console (sans l'é
 `cat <nom du fichier>`
 
 ## **La commande cp**
+Permet de copier un fichier du répertoire courant à un autre  
+`cp <nom d'un fichier> <chemin de la destination>`
+
 Permet de copier un fichier d'un répertoire à un autre  
-`cp <nom d'une fichier> <destination du fichier>`
+`cp <chemin du répertoire/nom du fichier> <chemin de la destionation>`
 
 

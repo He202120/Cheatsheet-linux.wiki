@@ -32,4 +32,8 @@ Permet d'afficher le chemin absolu du répertoire dans lequel on se trouve
 Permet d'afficher le contenu d'un fichier directement dans la console (sans l'éditer)  
 `cat <nom du fichier>`
 
+## **La commande cp**
+Permet de copier un fichier d'un répertoire à un autre  
+`cp <nom d'une fichier> <destination du fichier>`
+
 

@@ -6,6 +6,7 @@ Permet d'aller au répertoire précédent
   `cd -`
 
 Permet de revenir au répertoire home  
-  `cd ~`
+  `cd ~` ou `cd`
+
 
 

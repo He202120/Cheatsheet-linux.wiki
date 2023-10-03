@@ -45,4 +45,7 @@ Si l'on désire modifier le nom du fichier
 Permet de copier un répertoire  
 `cp -r <chemin du répertoire> <destination>`
 
+## **La commande mkdir**
+Permet de créer un répertoire    
+`mkdir <nom du répertoire>`
 

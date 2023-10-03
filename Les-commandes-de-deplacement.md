@@ -8,7 +8,10 @@ Permet d'aller au répertoire précédent
 Permet de revenir au répertoire home  
 `cd ~` ou `cd`
 
-Permet de d'aller au répertoire racine  
+Permet d'aller au répertoire racine  
 `cd /`
+
+Permet d'aller vers un répertoire grace à son chemin  
+`cd <chemin du répertoire>`
 
 

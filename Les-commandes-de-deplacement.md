@@ -1,4 +1,4 @@
-<h2>**La commande cd**</h2>
+## **La commande cd**
 Permet d'aller du répertoire courant vers le répertoire parent       
   `cd ..`   
 

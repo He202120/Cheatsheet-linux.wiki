@@ -82,6 +82,8 @@ Permet de créer un fichier
 Permet de gérer les permissions sur les répertoires et fichiers  
 `chmod <u(utilisateur)g(groupe)o(autre)=<r(lecture)w(write)x(exécution)> <nom du fichier ou répertoire>`
 
+## ****
+
 
 
 

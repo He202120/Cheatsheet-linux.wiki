@@ -66,6 +66,14 @@ Permet de supprimer un fichier
 Permet aussi de supprimer un répertoire et tout son contenu  
 `rm -rf <nom du répertoire>`
 
+## **La commande rmdir**
+Permet de supprimer un répertoire  
+`rmdir <nom du répertoire>`
+
+## **La commande man**
+Permet afficher des informations sur une commande  
+`man <nom de la commande>`
+
 
 
 

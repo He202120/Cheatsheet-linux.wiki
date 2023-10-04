@@ -36,3 +36,7 @@ Permet d'afficher les interfaces réseaux actives et inactives
 
 Ou on peut préciser l'interfaces  
 `ifconfig <nom de l'interface>`
+
+## **La commande python**
+Permet d'exécuter un script python    
+`python <nom du fichier.py>`

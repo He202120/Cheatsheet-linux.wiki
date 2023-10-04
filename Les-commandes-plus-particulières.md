@@ -10,5 +10,5 @@ Permet de unzip un fichier
 `unzip <nom du fichier zip>`
 
 ## **La commande tree**
-Permet d'afficher la hiérarchie d'un fichier ou répertoire  
-`tree <le fichier ou répertoire parent>`
+Permet d'afficher la hiérarchie d'un répertoire  
+`tree <le répertoire parent>`

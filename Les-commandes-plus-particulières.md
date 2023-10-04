@@ -21,4 +21,4 @@ Permet d'afficher les ports qui écoutent
 `netstat -l`
 
 On peut aussi l'utiliser avec la commande grep pour filtrer le résultat    
-`netstat -l | grep "<filtre>`
+`netstat -l | grep "<filtre>"`

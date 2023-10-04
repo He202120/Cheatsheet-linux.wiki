@@ -14,3 +14,8 @@ Permet d'afficher la hiérarchie d'un répertoire
 `tree <le répertoire parent>`
 
 ## **La commande netstat**
+Permet d'afficher des informations sur les connexions réseaux sur tout les ports   
+`netstat -a`
+
+Permet d'afficher les ports qui écoutent  
+`netstat -l`

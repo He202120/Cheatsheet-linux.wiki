@@ -26,3 +26,13 @@ On peut aussi l'utiliser avec la commande grep pour filtrer le résultat
 ## **La commande ping**
 Permet de ping un serveur à l'aide de son addresse ip pour vérifier si notre machine peut communiquer avec  
 `ping <ip du serveur>`
+
+## **La commande ifconfig**
+Permet d'afficher des informations sur les interfaces réseaux actives   
+`ifconfig`
+
+Permet d'afficher les interfaces réseaux actives et inactives  
+`ifconfig -a`
+
+Ou on peut préciser l'interfaces  
+`ifconfig <nom de l'interface>`

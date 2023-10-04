@@ -22,3 +22,7 @@ Permet d'afficher les ports qui écoutent
 
 On peut aussi l'utiliser avec la commande grep pour filtrer le résultat    
 `netstat -l | grep "<filtre>"`
+
+## **La commande ping**
+Permet de ping un serveur à l'aide de son addresse ip pour vérifier si notre machine peut communiquer avec  
+`ping <ip du serveur>`

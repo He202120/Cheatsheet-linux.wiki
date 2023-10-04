@@ -94,4 +94,8 @@ Permet d'ouvrir un éditeur de texte pour un fichier
 Permet d'afficher les x dernières lignes d'un fichier  
 `tail -n 3 <nom du fichier>`
 
+## **La commande clear**
+Permet de nettoyer l'interface de commande  
+`clear`
+
 
